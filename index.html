@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>策略工具首頁</title>
+<style>
+body{
+  margin:0;
+  background:#05060a;
+  color:#fff;
+  font-family:system-ui;
+}
+.container{
+  max-width:480px;
+  margin:auto;
+  padding:30px 16px;
+}
+h1{
+  text-align:center;
+  margin-bottom:30px;
+}
+.card{
+  background:#141826;
+  border-radius:18px;
+  padding:20px;
+  margin-bottom:20px;
+  text-align:center;
+  box-shadow:0 6px 16px rgba(0,0,0,.6);
+}
+.card h2{
+  margin:0 0 10px 0;
+}
+.card p{
+  color:#aaa;
+  font-size:14px;
+}
+.btn{
+  display:block;
+  width:100%;
+  padding:16px;
+  margin-top:12px;
+  font-size:18px;
+  border:none;
+  border-radius:14px;
+  cursor:pointer;
+  font-weight:700;
+}
+.btnBlue{background:#3b82ff;color:white}
+.btnGreen{background:#22c55e;color:white}
+.footer{
+  text-align:center;
+  margin-top:40px;
+  color:#666;
+  font-size:12px;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1>策略工具首頁</h1>
+
+  <div class="card">
+    <h2>SMR 算牌系統</h2>
+    <p>S / M / R 三套策略整合工具</p>
+    <button class="btn btnBlue" onclick="location.href='smr.html'">進入 SMR</button>
+  </div>
+
+  <div class="card">
+    <h2>MR 策略系統</h2>
+    <p>（未來擴充功能）</p>
+    <button class="btn btnGreen" onclick="alert('MR 尚未完成')">進入 MR</button>
+  </div>
+
+  <div class="footer">
+    © 2026 Strategy Tools
+  </div>
+</div>
+
+</body>
+</html>
